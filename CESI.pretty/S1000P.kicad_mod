@@ -1,0 +1,103 @@
+(footprint "S1000P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "63efb290-4955-4ac3-a886-ed20122e95b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Rotary Encoder"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b45bbee4-617d-491b-9442-47a934f7c857")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59b14fcd-56a3-4d90-8f5d-e6d4e7ce7829")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c32a3967-1ef2-4bc6-bbbd-780602d229bf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "S1000P"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "76737d21-b1d7-4c93-b700-ea14362f6885")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 4.318)
+		(size 2.2 2.2)
+		(drill 0.81)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6bcf42bf-1ae7-4ac0-8249-abef6c792a7c")
+	)
+	(pad "2" thru_hole circle
+		(at 0 7.318)
+		(size 2.2 2.2)
+		(drill 0.81)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7157d229-0cc5-402d-a144-b752ab884698")
+	)
+	(pad "3" thru_hole circle
+		(at 0 10.318)
+		(size 2.2 2.2)
+		(drill 0.81)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "91814fff-1933-4eb2-9db9-0c41189527c6")
+	)
+	(pad "4" thru_hole circle
+		(at 0 13.318)
+		(size 2.2 2.2)
+		(drill 0.81)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "14c40b9e-4972-4472-851c-ab0b464dbeb9")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,8 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"Q1";"TO92254P470H750-3";1;"2N2222A";;;
+2;"Q2";"TO220BH";1;"IRF4905";;;
+3;"R1";"R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal";1;"1K Resistor";;;
+4;"U1";"ESP32-S3-DevKitC";1;"ESP32-S3-DevKitC Socket";;;
+5;"U2, U3, U4, U5, U6, U7, U8, U10";"DIP762W45P254L1917H533Q14";8;"LS7366R Socket";;;
+6;"U9";"HSCDRRN400MD2A3";1;"HSC P Sensor Socket";;;
+7;"U19, U20";"PinSocket_1x22_P2.54mm_Vertical";2;"~";;;
